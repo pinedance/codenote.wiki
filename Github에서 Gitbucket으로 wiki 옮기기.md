@@ -1,8 +1,8 @@
-github wiki 주소
+github wiki 주소 clone
 ```
 git clone https://github.com/pinedance/learnLinux.wiki.git
 ```
-gitbucket wiki 주소
+gitbucket wiki 주소 clone
 ```
 git clone git@bitbucket.org:pinedance/learnlinux.git/wiki
 ```
