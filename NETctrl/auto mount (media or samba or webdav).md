@@ -21,9 +21,9 @@ UUID=60009ABF54FFC86A	/media/junho/Backup	ntfs	default	0	0
 다음으로 네트워크 상에 있는 네트워크 드라이브이다. samba를 통해서 연결한다. ([ref](http://www.cyberciti.biz/faq/configure-a-system-to-automount-a-samba-share-with-etcfstab/), [ref](http://forums.debian.net/viewtopic.php?f=5&t=73353 ), [ref](http://ubuntuforums.org/showthread.php?t=1871142))
 
 ```
-//192.168.31.114/center/	/home/junho/mnt/samba/center/	cifs	username=junho,password=kiom10,uid=junho,gid=junho	0	0
-//192.168.31.114/public3/	/home/junho/mnt/samba/public3/	cifs	username=junho,password=kiom10,uid=junho,gid=junho	0	0
-//192.168.31.127/repository/	/home/junho/mnt/samba/repository/	cifs	username=kiom_user,password=ansgjsdusrn,uid=junho,gid=junho	0	0
+//192.168.31.114/center/	/home/junho/mnt/samba/center/	cifs	username=#####,password=#####,uid=junho,gid=junho	0	0
+//192.168.31.114/public3/	/home/junho/mnt/samba/public3/	cifs	username=#####,password=#####,uid=junho,gid=junho	0	0
+//192.168.31.127/repository/	/home/junho/mnt/samba/repository/	cifs	username=#####,password=#####,uid=junho,gid=junho	0	0
 ```
 
 username, password는 네트워크 접근 요소이며, uid, gid는 현 시스템에서 권한을 어떻게 할 것인지 적는다. 주의할 점은 이 명령을 실행시키기 위해서는 시스템에 cifs-utils package가 install되어 있어야 한다는 점이다. 
