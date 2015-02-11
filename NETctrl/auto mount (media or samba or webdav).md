@@ -7,6 +7,8 @@ ubuntu 부팅 시 HDD, 네트워크 드라이브, webdav를 자동 연결(mount)
 auto mont의 정보는 `/etc/fstab` file에 설정된다. 이미 부팅시 필요한 HDD 등이 등록되어 있을 것이다. 
 아래와 같이 추가 정보를 입력하자. 현재 설정 예시이다. 
 
+## HDD (ntfs)
+
 먼저 HDD를 추가해 보자. 아래와 같이 입력한다. ([ref](http://askubuntu.com/questions/34731/howto-auto-mount-windows-partitions-using-etc-fstab))
 
 ```
@@ -17,6 +19,8 @@ UUID=60009ABF54FFC86A	/media/junho/Backup	ntfs	default	0	0
 ```
 
 `ntfs`는 저장소 형태에 해당한다. 이미 적혀 있는 HDD 입력 양식에 맞추면 된다. 다만 partition 고유의 UUID를 넣어야 하는데, 이를 확인하기 위해서 Gpart package를 사용하였다. 각 요소는 tab으로 구분한다. 
+
+## Samba
 
 다음으로 네트워크 상에 있는 네트워크 드라이브이다. samba를 통해서 연결한다. ([ref](http://www.cyberciti.biz/faq/configure-a-system-to-automount-a-samba-share-with-etcfstab/), [ref](http://forums.debian.net/viewtopic.php?f=5&t=73353 ), [ref](http://ubuntuforums.org/showthread.php?t=1871142))
 
@@ -33,6 +37,7 @@ username, password는 네트워크 접근 요소이며, uid, gid는 현 시스�
 ```
 sudo mount -t cifs //192.168.31.114/center/ ~/mnt/samba/center -o username=###,password=####,uid=junho,gid=junho
 ```
+## Webdav
 
 마지막으로 webdav이다. cubby의 예이다. ([ref](http://askubuntu.com/questions/277873/mount-webdav-fails-on-reboot))
 
