@@ -12,9 +12,9 @@ auto mont의 정보는 `/etc/fstab` file에 설정된다. 이미 부팅시 필�
 먼저 HDD를 추가해 보자. 아래와 같이 입력한다. ([ref](http://askubuntu.com/questions/34731/howto-auto-mount-windows-partitions-using-etc-fstab))
 
 ```
-UUID=D6D02124D0210C75	/media/junho/DATA2	ntfs	default	0	0
-UUID=449224979224900A	/media/junho/DATA1	ntfs	default	0	0
-UUID=60009ABF54FFC86A	/media/junho/Backup	ntfs	default	0	0
+UUID=D6D02124D0210C75	/media/junho/DATA2	ntfs	defaults	0	0
+UUID=449224979224900A	/media/junho/DATA1	ntfs	defaults	0	0
+UUID=60009ABF54FFC86A	/media/junho/Backup	ntfs	defaults	0	0
 
 ```
 
