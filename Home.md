@@ -1,1 +1,1 @@
-Welcome to the codenote wiki!
+Welcome to the pinedance.github.io wiki!
