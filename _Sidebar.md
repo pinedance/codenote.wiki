@@ -64,10 +64,11 @@
 
 * simple [[web servers]]
 
+* [[deployment]]
+
 ### Node.js
 
 * [[nodejs]]
-* [[nodejs study source]]
 * [[npm]]
 
 ### MEAN stack
@@ -77,3 +78,4 @@
 # ETC
 
 * [[presentation frameworks]]
+* [[open source project]]
