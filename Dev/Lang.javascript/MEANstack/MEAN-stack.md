@@ -1,6 +1,8 @@
-# MEAN stack
+MEAN stack
+==========
 
-## install
+install
+--------
 
 ### Step 1
 
@@ -27,4 +29,28 @@ or [MEAN.JS generator](http://meanjs.org/generator.html)
 npm install -g generator-meanjs
 yo meanjs [app-name]
 ```
+
+Books, Posts and Tutorials
+---------------------------
+
+Books
+
+* [MEAN Web Development](http://it-ebooks.info/book/4849/) by Amos Q. Haviv
+* [Mastering MEAN Web Development](https://www.packtpub.com/web-development/mastering-mean-web-development-video) by Luke Madera
+
+Posts
+
+Tutorials
+
+* [mastering mean](http://www.ibm.com/developerworks/library/?search_by=mastering+mean:)@IBM developerworks
+* [The 30 Day MEAN Stack Honolulu Challenge](http://www.bossable.com/555/mean-app-challenge/)@bossable
+
+
+Seed or Example Code
+--------------------
+
+* [amoshaviv/mean-web-development](https://github.com/amoshaviv/mean-web-development)
+* []PacktPublishing/Mastering-MEAN-Web-Development](https://github.com/PacktPublishing/Mastering-MEAN-Web-Development)
+* [MasteringMEAN/MEAN-Web-Development](https://github.com/MasteringMEAN/MEAN-Web-Development)
+
 
