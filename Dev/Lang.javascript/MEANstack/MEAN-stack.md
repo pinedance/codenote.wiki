@@ -42,15 +42,16 @@ Posts
 
 Tutorials
 
+* [Mean Stack Tutorial - Beginners Tutorial](http://www.bradoncode.com/tutorials/learn-mean-stack-tutorial/)
 * [mastering mean](http://www.ibm.com/developerworks/library/?search_by=mastering+mean:)@IBM developerworks
 * [The 30 Day MEAN Stack Honolulu Challenge](http://www.bossable.com/555/mean-app-challenge/)@bossable
-
+* [Building your first application with MongoDB: Creating a REST API using the MEAN Stack](https://www.mongodb.com/blog/post/building-your-first-application-mongodb-creating-rest-api-using-mean-stack-part-1)@mongodb
 
 Seed or Example Code
 --------------------
 
 * [amoshaviv/mean-web-development](https://github.com/amoshaviv/mean-web-development)
-* []PacktPublishing/Mastering-MEAN-Web-Development](https://github.com/PacktPublishing/Mastering-MEAN-Web-Development)
+* [PacktPublishing/Mastering-MEAN-Web-Development](https://github.com/PacktPublishing/Mastering-MEAN-Web-Development)
 * [MasteringMEAN/MEAN-Web-Development](https://github.com/MasteringMEAN/MEAN-Web-Development)
 
 
