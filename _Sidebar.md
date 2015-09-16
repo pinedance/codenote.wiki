@@ -1,32 +1,28 @@
-# FrontEnd
+contents
+========
 
-## JS
+JS general
+----------
 
 ### References
 
 * [Dive Into JavaScript](http://www.diveintojavascript.com/)
 
-* [[JS-Librarys]]
-
-### Study SRC
+### Study resources
 
 * [Javascript Garden](http://bonsaiden.github.io/JavaScript-Garden/ko/)
-
-### Issues
-
-* [[markup-language]]
 
 ### File IO
 
 * [[Reading-files-using-the-File-APIs]]
-
 * [[Read-and-write-file-with-angular-js]]
 
-### Library
+### [[javascript librarys]]
 
-* [[text editor]]
+### [[dev issue]]
 
-## AngularJS
+AngularJS
+----------
 
 ### References
 
@@ -39,44 +35,39 @@
 ### ngModule
 
 * [[markdown]]
-
 * [[file browser or manager for web]]
-
 * [[tree view]]
-
 * [[Grid or Table]]
-
 * [[multimedia]]
 
-# BackEnd
 
-## Storage
+[[nodejs]]
+-----------
 
-* [[firebase]]
+* [[npm]]
+* [[nodejs frameworks]]
+* [[MEAN stack]]
 
-* [[remoteStorage]]
+***
 
-* [[Deployd]]
+Deployment
+---------------
 
-* [[mongoLab]]
+### PasS
+
+* [[cloud deployment]]
+* cloud Storage
+
+    + [[firebase]]
+    + [[remoteStorage]]
+    + [[Deployd]]
+    + [[mongoLab]]
 
 ## Server
 
 * simple [[web servers]]
 
-* [[deployment]]
-
-### Node.js
-
-* [[nodejs]]
-* [[npm]]
-
-### MEAN stack
-
-* [[MEAN stack]]
-
 # ETC
 
 * [[Git]]
-* [[presentation frameworks]]
-* [[open source project]]
+* [[markup-language]]

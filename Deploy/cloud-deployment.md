@@ -1,5 +1,5 @@
-Deployment
-==========
+Cloud Deployment
+==================
 
 Heroku
 -------

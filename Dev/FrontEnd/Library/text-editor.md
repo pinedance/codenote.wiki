@@ -1,1 +1,0 @@
-[CodeMirror](http://codemirror.net/index.html)
