@@ -1,1 +1,0 @@
-vi, vim, nano, gedit

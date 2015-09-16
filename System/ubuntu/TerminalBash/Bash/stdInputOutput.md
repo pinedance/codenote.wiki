@@ -16,6 +16,7 @@ A number of other commands are powerful when combined with redirection commands:
 * `sort` : sorts lines of text alphabetically.
 * `uniq` : filters duplicate, adjacent lines of text.
 * `grep` : searches for a text pattern and outputs it. ("global regular expression print")
+
 ```
 # 대소문자 상관 없이 파일 내용에서 'Mount' 찾기 
 grep -i Mount mountains.txt
@@ -26,6 +27,7 @@ grep -Rl Mount ~/
 ```
 
 * `sed` : searches for a text pattern, modifies it, and outputs it.
+
 ```
 # 파일에서 snow를 rain으로 찾아 바꾸기. (/g가 없으면 처음 1번만 바꾸기)
 sed 's/snow/rain/g' forests.txt
