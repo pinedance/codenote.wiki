@@ -33,9 +33,9 @@ files.each do |file|
     doc[:changedTime] = File.new(file).ctime.strftime("%Y%m%d")  # 처음 작성 일자
     doc[:modifiedTime] = File.new(file).mtime.strftime("%Y%m%d")  # 최근 수정 일자
     
-    filebasename = File.basename(file, ".*")
+    doc[:basename] = File.basename(file, ".*")
     doc[:path] = File.dirname(file)
-    doc[:address] = doc[:path] + "/" + filebasename
+    doc[:address] = doc[:path] + "/" + doc[:basename]
 
     # doc title
     # fc = File.open(file)
@@ -48,7 +48,7 @@ files.each do |file|
     doc[:title] = # if firstline && ( firstline.strip != "" )
         # firstline.gsub(/#+[ ]*/, "").strip
     # else
-        filebasename
+        doc[:basename]
     # end
 
     # doc list
@@ -84,7 +84,7 @@ directories.sort.each do |d|
     doclistmd.puts "\n\n***\n\n" if dicDepth == 1
     doclistmd.puts "##{'#' * (dicDepth.size) } #{dicDepth[-1]}\n\n"
     if docList[d.to_sym]
-        doclistmd.puts docList[d.to_sym].sort{|a, b| a[:title] <=> b[:title]}.map{ |doc| "[#{doc[:title].gsub("_", " ")}](#{webroot + doc[:address]})" }.join("\n\n")
+        doclistmd.puts docList[d.to_sym].sort{|a, b| a[:title] <=> b[:title]}.map{ |doc| "[#{doc[:title].gsub("_", " ")}](#{webroot + doc[:basename]})" }.join("\n\n")
     end
     doclistmd.puts
 end
