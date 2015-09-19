@@ -7,7 +7,7 @@ Node frameworks
 
 blog
 
-* [ghost bit repo](https://github.com/tryghost/Ghost/tree/master)
+* [ghost git repo](https://github.com/tryghost/Ghost/tree/master)
 
 ### NodeBB
 
@@ -15,6 +15,12 @@ for forum and community
 
 * [Table of Contents — NodeBB 0.7.3 documentation](https://docs.nodebb.org/en/latest/)
 * [Node.js based Forum: NodeBB - JonathanMH](http://jonathanmh.com/node-js-based-forum-nodebb/) 
+
+### [KeystoneJS](http://keystonejs.com/)
+
+### [Meanbase]
+
+* [github repo](https://github.com/codingfriend1/meanbase-1.0.0)
 
 ### like stackoverflow?
 

@@ -56,12 +56,9 @@ Deployment
 ### PasS
 
 * [[cloud deployment]]
-* cloud Storage
-
-    + [[firebase]]
-    + [[remoteStorage]]
-    + [[Deployd]]
-    + [[mongoLab]]
+* [[database]]
+* [[media]]
+* [[email]]
 
 ## Server
 
