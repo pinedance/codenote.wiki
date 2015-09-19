@@ -8,7 +8,6 @@ rootpath = ARGV[0] || "."
 Dir.chdir("#{File.dirname(__FILE__)}")
 files = Dir["**/*"]
 
-docFiles = Array.new
 docList = Hash.new
 directories = Array.new
 
@@ -54,10 +53,9 @@ files.each do |file|
     # doc list
     if doc[:path] != ""
         docList[doc[:path].to_sym] ||= Array.new
-        docList[doc[:path].to_sym].push( {:title => doc[:title], :address => doc[:address]})
+        docList[doc[:path].to_sym].push( doc )
     end
     
-    docFiles.push(doc)
 end
 
 # print output
@@ -81,12 +79,14 @@ doclistmd.puts "=" * 18
 doclistmd.puts
 directories.sort.each do |d|
     dicDepth = d.split("/")
-    doclistmd.puts "\n\n***\n\n" if dicDepth == 1
+    # doclistmd.puts "\n\n***\n\n" if dicDepth.size == 1
     doclistmd.puts "##{'#' * (dicDepth.size) } #{dicDepth[-1]}\n\n"
     if docList[d.to_sym]
-        doclistmd.puts docList[d.to_sym].sort{|a, b| a[:title] <=> b[:title]}.map{ |doc| "[#{doc[:title].gsub("_", " ")}](#{webroot + doc[:basename]})" }.join("\n\n")
-    end
+        docList[d.to_sym].sort{|a, b| a[:title] <=> b[:title]}.each do |doc|
+            doclistmd.puts "* [#{doc[:title].gsub("_", " ")}](#{webroot + doc[:basename]})\n" 
+        end
     doclistmd.puts
+    end
 end
 printLog("end", task2)
 
