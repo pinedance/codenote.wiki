@@ -38,7 +38,18 @@ files.each do |file|
     doc[:address] = doc[:path] + "/" + filebasename
 
     # doc title
-    doc[:title] = filebasename
+    # fc = File.open(file)
+    # begin 
+    #     firstline = fc.readline        # http://stackoverflow.com/questions/1490138/reading-the-first-line-of-a-file-in-ruby
+    # rescue
+    #     firstline = nil
+    # end
+    
+    doc[:title] = # if firstline && ( firstline.strip != "" )
+        # firstline.gsub(/#+[ ]*/, "").strip
+    # else
+        filebasename
+    # end
 
     # doc list
     if doc[:path] != ""
@@ -61,6 +72,7 @@ def printLog(type, task)
 end
 
 ## make list.md
+webroot = "/pinedance/codenote/wiki/"
 task2 = rootpath + "/" + "_List.md"
 printLog("start", task2)
 doclistmd = File.open("#{task2}", 'w')
@@ -68,18 +80,13 @@ doclistmd.puts "Document List"
 doclistmd.puts "=" * 18
 doclistmd.puts
 directories.sort.each do |d|
-    doclistmd.puts "#{'#' * (d.split("/").size) } #{d.split("/")[-1]}\n\n"
+    dicDepth = d.split("/")
+    doclistmd.puts "\n\n***\n\n" if dicDepth == 1
+    doclistmd.puts "##{'#' * (dicDepth.size) } #{dicDepth[-1]}\n\n"
     if docList[d.to_sym]
-        doclistmd.puts docList[d.to_sym].sort{|a, b| a[:title] <=> b[:title]}.map{ |doc| "[#{doc[:title]}](#{'#' + doc[:address]})" }.join("\n\n")
+        doclistmd.puts docList[d.to_sym].sort{|a, b| a[:title] <=> b[:title]}.map{ |doc| "[#{doc[:title].gsub("_", " ")}](#{webroot + doc[:address]})" }.join("\n\n")
     end
     doclistmd.puts
 end
 printLog("end", task2)
 
-# aa = File.open("_deb.txt", 'w')
-# aa.puts "docFiles"
-# aa.puts JSON.pretty_generate(docFiles)
-# aa.puts "\n\ndocList"
-# aa.puts JSON.pretty_generate(docList)
-# aa.puts "\n\ndirectories"
-# aa.puts JSON.pretty_generate(directories)
