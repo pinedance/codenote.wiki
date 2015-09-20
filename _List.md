@@ -61,12 +61,13 @@ Document List
 ### Ruby
 
 * [functional-programing-with-ruby](/pinedance/codenote/wiki/functional-programing-with-ruby)
+* [method-chaining](/pinedance/codenote/wiki/method-chaining)
 
 ## System
 
 ### Mint
 
-* [초기설정](/pinedance/codenote/wiki/초기설정)
+* [Mint-init](/pinedance/codenote/wiki/Mint-init)
 
 ### ubuntu
 
