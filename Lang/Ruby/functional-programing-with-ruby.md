@@ -1,8 +1,18 @@
 functional programing with ruby
 ===============================
 
-reuse function
----------------
+* ref : [RubyFunctionalProgramming](https://code.google.com/p/tokland/wiki/RubyFunctionalProgramming) 
+
+useful functions
+----------------
+
+* [map](https://code.google.com/p/tokland/wiki/RubyFunctionalProgramming#init-empty_+_each_+_push_=_map)
+* [select/reject](https://code.google.com/p/tokland/wiki/RubyFunctionalProgramming#init-empty_+_each_+_conditional_push_-%3E_select/reject)
+* [inject/reduce](https://code.google.com/p/tokland/wiki/RubyFunctionalProgramming#initialize_+_each_+_accumulate_-%3E_inject)
+* [scan](https://code.google.com/p/tokland/wiki/RubyFunctionalProgramming#empty_+_each_+_accumulate_+_push_-%3E_scan)
+
+reuse custom function
+---------------------
 
 ```
 def df(f, *arg)
@@ -19,8 +29,7 @@ df( f1, 1, 3 )        # => 4
 df( f2, 1, 3, 2 )     # => 7
 ```
 
-Method Object
---------------
+### Method Object
 
 `method` function
 
@@ -32,8 +41,7 @@ end
 df( method(:f3), 3, 2 )     # => 9
 ```
 
-use function like variables
----------------------------
+### use function like variables
 
 `send` function
 
@@ -49,3 +57,6 @@ send( :f3, 3, 2 )             # => 9
 a = [1,2,3,4]
 a.send( :join, ":" )
 ```
+
+### [Currying](http://blog.khd.me/ruby/ruby-currying/)
+
