@@ -22,8 +22,8 @@ authentication
 use admin
 db.createUser(
   {
-    user: "ongoing",
-    pwd: "ansgjsdusrn",
+    user: "junho",
+    pwd: "780419",
     roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
   }
 )
@@ -35,3 +35,12 @@ db.createUser(
 use admin
 db.auth(<username>, <password>)
 ```
+
+원격접속
+----------------
+
+`/etc/mongod.conf` 설정 화일에서 `bind_ip`를 uncomment하고 특정 ip를 넣음. ex) `bind_ip = 192.168.73.18`
+
+임의의 접근을 허용하려면 `bind_ip = 0.0.0.0` [ref](http://aeonmedia.eu/2011/04/mongodb-setup-config-to-connect-by-remote-hosts-debian/)
+
+단, authentication 설정을 한 상태에서 실시한다. 

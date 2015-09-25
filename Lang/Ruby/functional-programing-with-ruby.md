@@ -1,7 +1,7 @@
 functional programing with ruby
 ===============================
 
-* ref : [RubyFunctionalProgramming](https://code.google.com/p/tokland/wiki/RubyFunctionalProgramming) 
+ref : [RubyFunctionalProgramming](https://code.google.com/p/tokland/wiki/RubyFunctionalProgramming) 
 
 useful functions
 ----------------
@@ -59,4 +59,57 @@ a.send( :join, ":" )
 ```
 
 ### [Currying](http://blog.khd.me/ruby/ruby-currying/)
+
+
+Destructuring
+--------------
+
+ref : [Learning Ruby through Clojure](https://medium.com/buttercloud-labs/learning-ruby-through-clojure-fee5eb990226)
+
+Returning more than one value from a function:
+
+```
+def get_position
+  [10, 20, 50]
+end
+x, y, z = get_position
+puts “x = #{x}, y = #{y}, z = #{z}”
+# x = 10, y = 20, z = 50
+```
+
+Argument destructuring:
+
+```
+peeps = [[“John”, [“male”, 28]], [“Jane”, [“female”,40]]]
+ 
+peeps.each do |(name, (gender, age))|
+  puts “#{name} is a #{age} year old #{gender}” 
+end
+# John is a 28 year old male
+# Jane is a 40 year old female
+```
+
+Lazy Sequences
+---------------
+
+general infinite loop:
+
+```
+# Given an infinite range, return the result of n+1
+# for the first 10 items
+(1..Float::INFINITY).map { |n| n+1 }.first(10)
+# Don't hold your breath
+```
+
+lazy infinite loop:
+
+```
+(1..Float::INFINITY).lazy.map { |n| n+1 }.first(10)
+=> [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+```
+
+Immutability
+-------------
+
+[`Object#freeze`](http://ruby-doc.org/core-2.2.3/Object.html#method-i-freeze)
 
