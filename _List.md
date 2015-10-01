@@ -56,12 +56,19 @@ Document List
 * [nodejs](/pinedance/codenote/wiki/nodejs)
 * [npm](/pinedance/codenote/wiki/npm)
 
+### MyProject
+
+* [2015autoProcessUsingMailing](/pinedance/codenote/wiki/2015autoProcessUsingMailing)
+
 ## Lang
 
 ### Ruby
 
 * [functional-programing-with-ruby](/pinedance/codenote/wiki/functional-programing-with-ruby)
+* [gem](/pinedance/codenote/wiki/gem)
+* [make-ruby-fast](/pinedance/codenote/wiki/make-ruby-fast)
 * [method-chaining](/pinedance/codenote/wiki/method-chaining)
+* [understand-ruby-class](/pinedance/codenote/wiki/understand-ruby-class)
 
 ## System
 
