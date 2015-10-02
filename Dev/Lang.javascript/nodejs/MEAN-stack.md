@@ -40,13 +40,19 @@ Books
 
 Posts
 
-Tutorials
+Tutorials 
 
 * [Mean Stack Tutorial - Beginners Tutorial](http://www.bradoncode.com/tutorials/learn-mean-stack-tutorial/)
 * [mastering mean](http://www.ibm.com/developerworks/library/?search_by=mastering+mean:)@IBM developerworks
 * [The 30 Day MEAN Stack Honolulu Challenge](http://www.bossable.com/555/mean-app-challenge/)@bossable
-* [Building your first application with MongoDB: Creating a REST API using the MEAN Stack](https://www.mongodb.com/blog/post/building-your-first-application-mongodb-creating-rest-api-using-mean-stack-part-1)@mongodb
-* [Building a CMS on the MEAN Stack](https://masteringmean.com/lessons/435-Building-a-CMS-on-the-MEAN-Stack)
+
+Tutorials Deep dive
+
+* API
+    + [Building your first application with MongoDB: Creating a REST API using the MEAN Stack](https://www.mongodb.com/blog/post/building-your-first-application-mongodb-creating-rest-api-using-mean-stack-part-1)@mongodb
+
+* CMS
+    + [Building a CMS on the MEAN Stack](https://masteringmean.com/lessons/435-Building-a-CMS-on-the-MEAN-Stack)
 
 Seed or Example Code
 --------------------
