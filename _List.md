@@ -52,6 +52,7 @@ Document List
 #### nodejs
 
 * [MEAN-stack](/pinedance/codenote/wiki/MEAN-stack)
+* [RESTfulAPI](/pinedance/codenote/wiki/RESTfulAPI)
 * [node-frameworks](/pinedance/codenote/wiki/node-frameworks)
 * [nodejs](/pinedance/codenote/wiki/nodejs)
 * [npm](/pinedance/codenote/wiki/npm)
@@ -181,4 +182,13 @@ Document List
 #### Tweak
 
 * [install themes(icons)](/pinedance/codenote/wiki/install themes(icons))
+
+## eMedia
+
+### eBook
+
+#### platform
+
+* [gitbook](/pinedance/codenote/wiki/gitbook)
+* [softcover](/pinedance/codenote/wiki/softcover)
 
