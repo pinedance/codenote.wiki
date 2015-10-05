@@ -43,3 +43,7 @@ eBook
 
 * [mastering nodejs](http://visionmedia.github.io/masteringnode/)
 
+set ENVironment
+----------------
+
+[Bootstraping a Node.js App for Dev/Prod Environment](http://himanshu.gilani.info/blog/2012/09/26/bootstraping-a-node-dot-js-app-for-dev-slash-prod-environment/)
