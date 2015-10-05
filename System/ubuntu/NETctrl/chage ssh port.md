@@ -14,7 +14,7 @@ $sudo service ssh restart
 
 `sudo /etc/init.d/ssh restart` 보다 위의 명령 권장
 
-__주의! 성공하지 못할 경우 다시 접속하지 못할 수가 있다!!!__ 다행히 cloud9 console 접근이 가능해 복구했다.
+_주의! 성공하지 못할 경우 다시 접속하지 못할 수가 있다!!!_ 다행히 cloud9 console 접근이 가능해 복구했다.
 
 ## 참고
 

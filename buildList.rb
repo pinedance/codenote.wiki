@@ -8,7 +8,7 @@ rootpath = ARGV[0] || "."
 Dir.chdir("#{File.dirname(__FILE__)}")
 files = Dir["**/*"]
 
-docList = Hash.new
+docList, tags = Hash.new, Hash.new
 directories = Array.new
 
 files.each do |file|
@@ -50,12 +50,22 @@ files.each do |file|
         doc[:basename]
     # end
 
-    # doc list
-    if doc[:path] != ""
+
+    unless doc[:path] == ""
+        # doc list
         docList[doc[:path].to_sym] ||= Array.new
         docList[doc[:path].to_sym].push( doc )
+        # doc tags
+        doc[:tags] = File.open(file, 'r').read.scan(/[*_][*_](.+?)[*_][*_]/).flatten
     end
-    
+
+    # input tag pool
+    if doc[:tags] && (doc[:tags].size > 0)
+        doc[:tags].each do |tag|
+            tags[tag.to_sym] ||= Array.new
+            tags[tag.to_sym].push({:title => doc[:title], :address => doc[:address]})
+        end
+    end
 end
 
 # print output
@@ -77,6 +87,7 @@ doclistmd = File.open("#{task2}", 'w')
 doclistmd.puts "Document List"
 doclistmd.puts "=" * 18
 doclistmd.puts
+doclistmd.puts "**[Tag List](/pinedance/codenote/wiki/_Tag)**\n"
 directories.sort.each do |d|
     dicDepth = d.split("/")
     # doclistmd.puts "\n\n***\n\n" if dicDepth.size == 1
@@ -90,3 +101,19 @@ directories.sort.each do |d|
 end
 printLog("end", task2)
 
+## make tag.md
+webroot = "/pinedance/codenote/wiki/"
+task1 = rootpath + "/" + "_Tag.md"
+printLog("start", task2)
+docltagmd = File.open("#{task1}", 'w')
+docltagmd.puts "Tag List"
+docltagmd.puts "=" * 18
+docltagmd.puts
+_tags = tags.sort {|x,y| x[0] <=> y[0] }
+_tags.each do |e|
+    tag, docs = e[0], e[1]
+    docltagmd.puts "### #{tag}\n\n"
+    docltagmd.puts docs.map{|doc| "[#{doc[:title]}](#{'#' + doc[:address]})" }.join("; ")
+    docltagmd.puts 
+end
+printLog("end", task1)

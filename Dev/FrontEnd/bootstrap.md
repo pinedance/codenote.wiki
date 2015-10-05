@@ -11,7 +11,7 @@ ref
 [LayoutIt!](http://www.layoutit.com/)
 ------------
 
-web app
+web app __editor__
 
 free
 
