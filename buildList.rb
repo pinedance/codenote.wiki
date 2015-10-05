@@ -87,7 +87,6 @@ doclistmd = File.open("#{task2}", 'w')
 doclistmd.puts "Document List"
 doclistmd.puts "=" * 18
 doclistmd.puts
-doclistmd.puts "**[Tag List](/pinedance/codenote/wiki/_Tag)**\n"
 directories.sort.each do |d|
     dicDepth = d.split("/")
     # doclistmd.puts "\n\n***\n\n" if dicDepth.size == 1

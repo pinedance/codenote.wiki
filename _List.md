@@ -1,7 +1,6 @@
 Document List
 ==================
 
-**[Tag List](/pinedance/codenote/wiki/_Tag)**
 ## Deploy
 
 * [cloud-deployment](/pinedance/codenote/wiki/cloud-deployment)
