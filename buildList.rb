@@ -101,7 +101,6 @@ end
 printLog("end", task2)
 
 ## make tag.md
-webroot = "/pinedance/codenote/wiki/"
 task1 = rootpath + "/" + "_Tag.md"
 printLog("start", task2)
 docltagmd = File.open("#{task1}", 'w')
