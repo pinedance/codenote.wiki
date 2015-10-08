@@ -44,3 +44,29 @@ db.auth(<username>, <password>)
 임의의 접근을 허용하려면 `bind_ip = 0.0.0.0` [ref](http://aeonmedia.eu/2011/04/mongodb-setup-config-to-connect-by-remote-hosts-debian/)
 
 단, authentication 설정을 한 상태에서 실시한다. 
+
+json file dump
+----------------
+
+```
+// seed.json
+[
+    { name: "Widget 1", desc: "This is Widget 1" },
+    { name: "Widget 2", desc: "This is Widget 2" }
+]
+```
+
+위와 같은 형태일 때
+```
+mongoimport --db <db-name> --collection <coll-name> --type json --file <seed.json> --jsonArray
+```
+
+```
+{ name: "Widget 1", desc: "This is Widget 1" }
+{ name: "Widget 2", desc: "This is Widget 2" }
+```
+
+위와 같은 형태일 때
+```
+mongoimport --db <db-name> --collection <coll-name> --type json --file <seed.json>
+```
