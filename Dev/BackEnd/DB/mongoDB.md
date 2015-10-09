@@ -45,7 +45,7 @@ db.auth(<username>, <password>)
 
 단, authentication 설정을 한 상태에서 실시한다. 
 
-json file dump
+[json file dump](http://zaiste.net/2012/08/importing_json_into_mongodb/)
 ----------------
 
 ```
