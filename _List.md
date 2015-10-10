@@ -30,8 +30,6 @@ Document List
 
 ### FrontEnd
 
-* [bootstrap](/pinedance/codenote/wiki/bootstrap)
-
 #### Angularjs
 
 * [Grid-or-Table](/pinedance/codenote/wiki/Grid-or-Table)
@@ -48,12 +46,13 @@ Document List
 
 #### UIdesign
 
-### Lang.javascript
+* [bootstrap](/pinedance/codenote/wiki/bootstrap)
 
-* [dev-issue](/pinedance/codenote/wiki/dev-issue)
-* [javascript-librarys](/pinedance/codenote/wiki/javascript-librarys)
+### MyProject
 
-#### nodejs
+* [2015autoProcessUsingMailing](/pinedance/codenote/wiki/2015autoProcessUsingMailing)
+
+### Nodejs
 
 * [MEAN-stack](/pinedance/codenote/wiki/MEAN-stack)
 * [RESTfulAPI](/pinedance/codenote/wiki/RESTfulAPI)
@@ -61,11 +60,21 @@ Document List
 * [nodejs](/pinedance/codenote/wiki/nodejs)
 * [npm](/pinedance/codenote/wiki/npm)
 
-### MyProject
-
-* [2015autoProcessUsingMailing](/pinedance/codenote/wiki/2015autoProcessUsingMailing)
-
 ## Lang
+
+### Clojure
+
+* [androidWihClojure](/pinedance/codenote/wiki/androidWihClojure)
+
+### JAVA
+
+* [Tutorial](/pinedance/codenote/wiki/Tutorial)
+
+### Javascript
+
+* [dev-issue](/pinedance/codenote/wiki/dev-issue)
+* [javascript-librarys](/pinedance/codenote/wiki/javascript-librarys)
+* [nativeApp](/pinedance/codenote/wiki/nativeApp)
 
 ### Ruby
 
