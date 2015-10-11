@@ -78,6 +78,8 @@ Document List
 
 ### Ruby
 
+* [dynamic-programing](/pinedance/codenote/wiki/dynamic-programing)
+* [for-fun](/pinedance/codenote/wiki/for-fun)
 * [functional-programing-with-ruby](/pinedance/codenote/wiki/functional-programing-with-ruby)
 * [gem](/pinedance/codenote/wiki/gem)
 * [make-ruby-fast](/pinedance/codenote/wiki/make-ruby-fast)
