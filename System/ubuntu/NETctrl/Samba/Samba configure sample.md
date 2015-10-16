@@ -1,4 +1,4 @@
-		#
+		# /etc/samba/smb.conf
 		# Sample configuration file for the Samba suite for Debian GNU/Linux.
 		#
 		#

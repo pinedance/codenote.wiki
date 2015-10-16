@@ -30,3 +30,16 @@ git reset --hard ORIG_HEAD
 
 If you wanna keep your changes `git reset --merge ORIG_HEAD`
 
+Issues
+-------
+
+### [윈도우에서 git로 작업할때 줄바꿈 문제 해결](http://totoro3040.blogspot.kr/2013/12/git.html)
+
+Git은 커밋할 때 자동으로 CRLF를 LF로 변환해주고 반대로 Checkout할 때 LF를 CRLF로 변환해 주는 기능이 있다. core.autocrlf 설정으로 이 기능을 켤 수 있다. 윈도에서 이 값을 true로 설정하면 Checkout할 때 LF 문자가 CRLR 문자로 변환된다
+
+확인방법은 .gitconfig 파일을 열어보면 된다.
+
+```
+git config --global core.autocrlf true
+```
+
