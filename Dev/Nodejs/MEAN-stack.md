@@ -54,11 +54,15 @@ Tutorials Deep dive
 * CMS
     + [Building a CMS on the MEAN Stack](https://masteringmean.com/lessons/435-Building-a-CMS-on-the-MEAN-Stack)
 
-Seed or Example Code
---------------------
+Seed 
+-----
+
+* [PacktPublishing/Mastering-MEAN-Web-Development](https://github.com/PacktPublishing/Mastering-MEAN-Web-Development)
+
+Example Code
+-------------
 
 * [amoshaviv/mean-web-development](https://github.com/amoshaviv/mean-web-development)
-* [PacktPublishing/Mastering-MEAN-Web-Development](https://github.com/PacktPublishing/Mastering-MEAN-Web-Development)
 * [MasteringMEAN/MEAN-Web-Development](https://github.com/MasteringMEAN/MEAN-Web-Development)
 
 

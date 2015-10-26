@@ -80,4 +80,18 @@ Etc
 
 ### text editor
 
+[Javascript WYSIWYG editors](https://github.com/cheeaun/mooeditable/wiki/Javascript-WYSIWYG-editors)
+
+Light Feature
+
+* [summernote](http://summernote.org/#/)
+* [Trumbowyg](http://alex-d.github.io/Trumbowyg/)
+* [froala](https://www.froala.com/wysiwyg-editor)
+ 
+Full Feature
+
 * [CodeMirror](http://codemirror.net/index.html)
+
+Markdown
+
+* [simplemde-markdown-editor](https://github.com/NextStepWebs/simplemde-markdown-editor)
