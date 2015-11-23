@@ -1,1 +1,0 @@
-git 간략 사용법([here](http://trend21c.tistory.com/1453))

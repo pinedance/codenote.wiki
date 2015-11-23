@@ -1,10 +1,6 @@
 Document List
 ==================
 
-## Deploy
-
-* [cloud-deployment](/pinedance/codenote/wiki/cloud-deployment)
-
 ## Dev
 
 ### BackEnd
@@ -23,16 +19,33 @@ Document List
 
 * [web-servers](/pinedance/codenote/wiki/web-servers)
 
+### Deploy
+
+* [cloud-deployment](/pinedance/codenote/wiki/cloud-deployment)
+
 ### Etc
 
-* [Git](/pinedance/codenote/wiki/Git)
 * [markup-language](/pinedance/codenote/wiki/markup-language)
+
+#### GIT
+
+* [Git](/pinedance/codenote/wiki/Git)
+* [Git Gui in ubuntu](/pinedance/codenote/wiki/Git Gui in ubuntu)
+* [Git 간략 사용법](/pinedance/codenote/wiki/Git 간략 사용법)
+* [Git 간략 사용법2](/pinedance/codenote/wiki/Git 간략 사용법2)
+* [Github에서 Gitbucket으로 wiki 옮기기](/pinedance/codenote/wiki/Github에서 Gitbucket으로 wiki 옮기기)
+* [Sharpen your Git-Fu with 10 more commands](/pinedance/codenote/wiki/Sharpen your Git-Fu with 10 more commands)
+* [SparkleShare](/pinedance/codenote/wiki/SparkleShare)
+* [[강추]Starting with git using just 10 commands](/pinedance/codenote/wiki/[강추]Starting with git using just 10 commands)
+* [error solusion : expected old new ref](/pinedance/codenote/wiki/error solusion : expected old_new_ref)
+* [install git in ubuntu](/pinedance/codenote/wiki/install git in ubuntu)
 
 ### FrontEnd
 
 #### Angularjs
 
 * [Grid-or-Table](/pinedance/codenote/wiki/Grid-or-Table)
+* [cheatSheet](/pinedance/codenote/wiki/cheatSheet)
 * [file-browser-or-manager-for-web](/pinedance/codenote/wiki/file-browser-or-manager-for-web)
 * [make-custom-module-and-inject](/pinedance/codenote/wiki/make-custom-module-and-inject)
 * [markdown](/pinedance/codenote/wiki/markdown)
@@ -108,28 +121,6 @@ Document List
 * [user 추가](/pinedance/codenote/wiki/user 추가)
 * [그룹관리](/pinedance/codenote/wiki/그룹관리)
 
-#### GIT
-
-* [Git Gui in ubuntu](/pinedance/codenote/wiki/Git Gui in ubuntu)
-* [Git 간략 사용법](/pinedance/codenote/wiki/Git 간략 사용법)
-* [Git 간략 사용법2](/pinedance/codenote/wiki/Git 간략 사용법2)
-* [Github에서 Gitbucket으로 wiki 옮기기](/pinedance/codenote/wiki/Github에서 Gitbucket으로 wiki 옮기기)
-* [Sharpen your Git-Fu with 10 more commands](/pinedance/codenote/wiki/Sharpen your Git-Fu with 10 more commands)
-* [SparkleShare](/pinedance/codenote/wiki/SparkleShare)
-* [[강추]Starting with git using just 10 commands](/pinedance/codenote/wiki/[강추]Starting with git using just 10 commands)
-* [error solusion : expected old new ref](/pinedance/codenote/wiki/error solusion : expected old_new_ref)
-* [install git in ubuntu](/pinedance/codenote/wiki/install git in ubuntu)
-
-#### GUIctrl
-
-* [How To Set up GUI On AWS EC2 Ubuntu server](/pinedance/codenote/wiki/How To Set up GUI On AWS EC2 Ubuntu server)
-* [xrdp, 윈도우 원격 데스크톱으로 우분투 원격제어](/pinedance/codenote/wiki/xrdp, 윈도우 원격 데스크톱으로 우분투 원격제어)
-
-##### IDE
-
-* [Clodu9](/pinedance/codenote/wiki/Clodu9)
-* [CodeBox](/pinedance/codenote/wiki/CodeBox)
-
 #### Language
 
 * [Input Method (입력기, 한글)](/pinedance/codenote/wiki/Input Method (입력기, 한글))
@@ -138,7 +129,6 @@ Document List
 
 #### NETctrl
 
-* [auto mount (media or samba or webdav)](/pinedance/codenote/wiki/auto mount (media or samba or webdav))
 * [chage ssh port](/pinedance/codenote/wiki/chage ssh port)
 
 ##### Samba
@@ -166,6 +156,16 @@ Document List
 * [Unable to locate package](/pinedance/codenote/wiki/Unable to locate package)
 * [dependency-problems-prevent-configuration-of-grub-pc](/pinedance/codenote/wiki/dependency-problems-prevent-configuration-of-grub-pc)
 
+##### GUIctrl
+
+* [How To Set up GUI On AWS EC2 Ubuntu server](/pinedance/codenote/wiki/How To Set up GUI On AWS EC2 Ubuntu server)
+* [xrdp, 윈도우 원격 데스크톱으로 우분투 원격제어](/pinedance/codenote/wiki/xrdp, 윈도우 원격 데스크톱으로 우분투 원격제어)
+
+##### IDE
+
+* [Clodu9](/pinedance/codenote/wiki/Clodu9)
+* [CodeBox](/pinedance/codenote/wiki/CodeBox)
+
 #### System
 
 * [AWS EC2에 한글 한문이 제대로 표시되지 않을 때?](/pinedance/codenote/wiki/AWS EC2에 한글 한문이 제대로 표시되지 않을 때?)
@@ -177,6 +177,10 @@ Document List
 
 * [E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem.](/pinedance/codenote/wiki/E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem.)
 * [Windows manager problem](/pinedance/codenote/wiki/Windows manager problem)
+
+##### FileSystem
+
+* [fstab(mount)media or samba or webdav](/pinedance/codenote/wiki/fstab(mount)media or samba or webdav)
 
 #### TerminalBash
 

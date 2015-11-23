@@ -1,1 +1,0 @@
-follow [this](https://www.rosehosting.com/blog/how-to-install-configure-and-use-git-on-an-ubuntu-14-04-lts-vps/)

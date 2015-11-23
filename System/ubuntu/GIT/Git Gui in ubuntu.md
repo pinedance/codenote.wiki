@@ -1,3 +1,0 @@
-[here](http://www.maketecheasier.com/6-useful-graphical-git-client-for-linux/)
-
-Gitg를 써보자.....

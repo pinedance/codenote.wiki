@@ -37,7 +37,7 @@ Forum and Community
 Wiki
 -----
 
-### [jingo](ttps://github.com/claudioc/jingo)
+### [jingo](https://github.com/claudioc/jingo)
 
 ### [nodewiki](https://github.com/nhoss2/nodewiki)
 
