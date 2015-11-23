@@ -1,0 +1,1 @@
++ [Git for the lazy](http://wiki.spheredev.org/Git_for_the_lazy)
