@@ -60,6 +60,7 @@ Document List
 
 #### Lib
 
+* [dates time](/pinedance/codenote/wiki/dates_time)
 * [tree](/pinedance/codenote/wiki/tree)
 
 #### UIdesign
@@ -189,19 +190,16 @@ Document List
 
 #### TerminalBash
 
-* [apt-get](/pinedance/codenote/wiki/apt-get)
-* [environment](/pinedance/codenote/wiki/environment)
-* [restart or shutdown system](/pinedance/codenote/wiki/restart or shutdown system)
-* [useful expression](/pinedance/codenote/wiki/useful expression)
-* [리눅스 터미널 명령어 모음](/pinedance/codenote/wiki/리눅스 터미널 명령어 모음)
-* [압축](/pinedance/codenote/wiki/압축)
-
-##### Bash
-
 * [Basic Linux Command](/pinedance/codenote/wiki/Basic Linux Command)
+* [apt-get](/pinedance/codenote/wiki/apt-get)
+* [environment variables](/pinedance/codenote/wiki/environment_variables)
+* [restart or shutdown system](/pinedance/codenote/wiki/restart or shutdown system)
 * [stdInputOutput](/pinedance/codenote/wiki/stdInputOutput)
 * [tutorials](/pinedance/codenote/wiki/tutorials)
+* [useful expression](/pinedance/codenote/wiki/useful expression)
 * [기본 명령어](/pinedance/codenote/wiki/기본_명령어)
+* [리눅스 터미널 명령어 모음](/pinedance/codenote/wiki/리눅스 터미널 명령어 모음)
+* [압축](/pinedance/codenote/wiki/압축)
 
 #### Tweak
 
