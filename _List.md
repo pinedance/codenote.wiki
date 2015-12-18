@@ -97,6 +97,7 @@ Document List
 
 ### Ruby
 
+* [block-parameters](/pinedance/codenote/wiki/block-parameters)
 * [dynamic-programing](/pinedance/codenote/wiki/dynamic-programing)
 * [for-fun](/pinedance/codenote/wiki/for-fun)
 * [functional-programing-with-ruby](/pinedance/codenote/wiki/functional-programing-with-ruby)
@@ -104,6 +105,10 @@ Document List
 * [make-ruby-fast](/pinedance/codenote/wiki/make-ruby-fast)
 * [method-chaining](/pinedance/codenote/wiki/method-chaining)
 * [understand-ruby-class](/pinedance/codenote/wiki/understand-ruby-class)
+
+## MachineLearning
+
+* [text-analysis](/pinedance/codenote/wiki/text-analysis)
 
 ## System
 
