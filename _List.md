@@ -108,6 +108,7 @@ Document List
 
 ## MachineLearning
 
+* [AHP](/pinedance/codenote/wiki/AHP)
 * [text-analysis](/pinedance/codenote/wiki/text-analysis)
 
 ## System
@@ -115,6 +116,11 @@ Document List
 ### Mint
 
 * [Mint-init](/pinedance/codenote/wiki/Mint-init)
+
+### Winodws
+
+* [git](/pinedance/codenote/wiki/git)
+* [ssh](/pinedance/codenote/wiki/ssh)
 
 ### ubuntu
 
