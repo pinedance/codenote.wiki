@@ -1,6 +1,17 @@
 Document List
 ==================
 
+## DataScience
+
+### MachineLearning
+
+* [AHP](/pinedance/codenote/wiki/AHP)
+* [text-analysis](/pinedance/codenote/wiki/text-analysis)
+
+### NetworkAna
+
+* [VOSviewer](/pinedance/codenote/wiki/VOSviewer)
+
 ## Dev
 
 ### BackEnd
@@ -48,6 +59,8 @@ Document List
 * [Grid-or-Table](/pinedance/codenote/wiki/Grid-or-Table)
 * [cheatSheet](/pinedance/codenote/wiki/cheatSheet)
 * [file-browser-or-manager-for-web](/pinedance/codenote/wiki/file-browser-or-manager-for-web)
+* [lib-tag](/pinedance/codenote/wiki/lib-tag)
+* [lib-texteditor](/pinedance/codenote/wiki/lib-texteditor)
 * [make-custom-module-and-inject](/pinedance/codenote/wiki/make-custom-module-and-inject)
 * [markdown](/pinedance/codenote/wiki/markdown)
 * [multimedia](/pinedance/codenote/wiki/multimedia)
@@ -79,11 +92,17 @@ Document List
 * [nodejs](/pinedance/codenote/wiki/nodejs)
 * [npm](/pinedance/codenote/wiki/npm)
 
+## Domain
+
 ## Lang
 
 ### Clojure
 
 * [androidWihClojure](/pinedance/codenote/wiki/androidWihClojure)
+
+### Etc
+
+* [RegularExpressions](/pinedance/codenote/wiki/RegularExpressions)
 
 ### JAVA
 
@@ -106,11 +125,6 @@ Document List
 * [method-chaining](/pinedance/codenote/wiki/method-chaining)
 * [understand-ruby-class](/pinedance/codenote/wiki/understand-ruby-class)
 
-## MachineLearning
-
-* [AHP](/pinedance/codenote/wiki/AHP)
-* [text-analysis](/pinedance/codenote/wiki/text-analysis)
-
 ## System
 
 ### Mint
@@ -124,19 +138,23 @@ Document List
 
 ### ubuntu
 
-* [Home](/pinedance/codenote/wiki/Home)
-* [How to Open Terminal to a Specific Folder in Ubuntu’s File Browser](/pinedance/codenote/wiki/How to Open Terminal to a Specific Folder in Ubuntu’s File Browser)
-* [Ubuntu, Open as administrator in right click menu](/pinedance/codenote/wiki/Ubuntu, Open as administrator in right click menu)
-* [initUbuntu](/pinedance/codenote/wiki/initUbuntu)
-* [ubuntu 14.04](/pinedance/codenote/wiki/ubuntu 14.04)
-* [ubuntu 14.04 초기 설정](/pinedance/codenote/wiki/ubuntu 14.04 초기 설정)
+* [전원 켜질 때 자동 실행 시키기](/pinedance/codenote/wiki/전원 켜질 때 자동 실행 시키기)
 
 #### Auth
 
 * [directory & file 권한설정](/pinedance/codenote/wiki/directory & file 권한설정)
 * [group 관리](/pinedance/codenote/wiki/group 관리)
 * [user 추가](/pinedance/codenote/wiki/user 추가)
-* [그룹관리](/pinedance/codenote/wiki/그룹관리)
+
+#### Error
+
+* [E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem.](/pinedance/codenote/wiki/E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem.)
+* [Windows manager problem](/pinedance/codenote/wiki/Windows manager problem)
+
+#### FileSystem
+
+* [Linux Directory Structure](/pinedance/codenote/wiki/Linux Directory Structure)
+* [fstab(mount)media or samba or webdav](/pinedance/codenote/wiki/fstab(mount)media or samba or webdav)
 
 #### Language
 
@@ -183,22 +201,6 @@ Document List
 * [Clodu9](/pinedance/codenote/wiki/Clodu9)
 * [CodeBox](/pinedance/codenote/wiki/CodeBox)
 
-#### System
-
-* [AWS EC2에 한글 한문이 제대로 표시되지 않을 때?](/pinedance/codenote/wiki/AWS EC2에 한글 한문이 제대로 표시되지 않을 때?)
-* [How to turn off monitor by hotkeys?](/pinedance/codenote/wiki/How to turn off monitor by hotkeys?)
-* [Linux Directory Structure](/pinedance/codenote/wiki/Linux Directory Structure)
-* [전원 켜질 때 자동 실행 시키기](/pinedance/codenote/wiki/전원 켜질 때 자동 실행 시키기)
-
-##### Error
-
-* [E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem.](/pinedance/codenote/wiki/E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem.)
-* [Windows manager problem](/pinedance/codenote/wiki/Windows manager problem)
-
-##### FileSystem
-
-* [fstab(mount)media or samba or webdav](/pinedance/codenote/wiki/fstab(mount)media or samba or webdav)
-
 #### TerminalBash
 
 * [Basic Linux Command](/pinedance/codenote/wiki/Basic Linux Command)
@@ -214,7 +216,15 @@ Document List
 
 #### Tweak
 
+* [AWS EC2에 한글 한문이 제대로 표시되지 않을 때?](/pinedance/codenote/wiki/AWS EC2에 한글 한문이 제대로 표시되지 않을 때?)
+* [Folder Customizing](/pinedance/codenote/wiki/Folder Customizing)
+* [How to turn off monitor by hotkeys?](/pinedance/codenote/wiki/How to turn off monitor by hotkeys?)
 * [install themes(icons)](/pinedance/codenote/wiki/install themes(icons))
+
+#### initialize
+
+* [initUbuntu](/pinedance/codenote/wiki/initUbuntu)
+* [ubuntu 14.04 초기 설정](/pinedance/codenote/wiki/ubuntu 14.04 초기 설정)
 
 ## UsefulSkill
 
