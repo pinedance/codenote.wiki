@@ -91,7 +91,10 @@ Light Feature
 Full Feature
 
 * [CodeMirror](http://codemirror.net/index.html)
+* [SmartEditor Basic](http://dev.naver.com/projects/smarteditor) @ Naver
+* [DaumEditor](https://github.com/kakao/DaumEditor) @ Daum
 
 Markdown
 
+* [Hallo](http://hallojs.org/demo/markdown/)
 * [simplemde-markdown-editor](https://github.com/NextStepWebs/simplemde-markdown-editor)

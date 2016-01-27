@@ -1,5 +1,7 @@
 유저가 속한 그룹 보기
 
+from [here](http://mintnlatte.tistory.com/265)
+
 ```
 groups <USER>
 ```
