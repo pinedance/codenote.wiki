@@ -3,6 +3,8 @@ Document List
 
 ## DataScience
 
+* [natural-language-processing](/pinedance/codenote/wiki/natural-language-processing)
+
 ### MachineLearning
 
 * [AHP](/pinedance/codenote/wiki/AHP)
@@ -92,6 +94,11 @@ Document List
 * [nodejs](/pinedance/codenote/wiki/nodejs)
 * [npm](/pinedance/codenote/wiki/npm)
 
+### hybridApp
+
+* [hybrid-destop-app](/pinedance/codenote/wiki/hybrid-destop-app)
+* [hybrid-mobile-app](/pinedance/codenote/wiki/hybrid-mobile-app)
+
 ## Domain
 
 ## Lang
@@ -114,9 +121,15 @@ Document List
 * [javascript-librarys](/pinedance/codenote/wiki/javascript-librarys)
 * [nativeApp](/pinedance/codenote/wiki/nativeApp)
 
+### R
+
+* [dplyr-ggplot2](/pinedance/codenote/wiki/dplyr-ggplot2)
+
 ### Ruby
 
+* [Text-Processing-with-Ruby](/pinedance/codenote/wiki/Text-Processing-with-Ruby)
 * [block-parameters](/pinedance/codenote/wiki/block-parameters)
+* [commandline-skill](/pinedance/codenote/wiki/commandline-skill)
 * [dynamic-programing](/pinedance/codenote/wiki/dynamic-programing)
 * [for-fun](/pinedance/codenote/wiki/for-fun)
 * [functional-programing-with-ruby](/pinedance/codenote/wiki/functional-programing-with-ruby)
@@ -126,6 +139,12 @@ Document List
 * [understand-ruby-class](/pinedance/codenote/wiki/understand-ruby-class)
 
 ## System
+
+* [etc](/pinedance/codenote/wiki/etc)
+
+### Mac
+
+* [beautify mac terminal](/pinedance/codenote/wiki/beautify_mac_terminal)
 
 ### Mint
 
