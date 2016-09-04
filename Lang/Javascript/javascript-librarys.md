@@ -45,23 +45,54 @@ visualization
 
     + ex: [웹 개발을 편하게 - Yeoman](http://javarouka.github.io/pt/yeoman/#/)
 
-make SPA
----------
-
-### web design
+web design
+-----------
 
 * [bootstrap](http://getbootstrap.com/)
 * [progress.js](http://usablica.github.io/progress.js/)
 * [Switchery](http://abpetkov.github.io/switchery/)
 * [Echo.js](http://toddmotto.com/echo-js-simple-javascript-image-lazy-loading/)
 
-### JavaScript framework
+JavaScript framework
+----------------------
 
 * [AngularJS]()
 * [Backbone.js]()
 * [Ext JS](http://www.sencha.com/products/extjs/)
 * [YUI.js](http://yuilibrary.com/)
 * [Vue.js](http://vuejs.org/)
+
+text editor
+------------
+
+[Javascript WYSIWYG editors](https://github.com/cheeaun/mooeditable/wiki/Javascript-WYSIWYG-editors)
+
+### Light Feature
+
+* [slate](https://github.com/ianstormtaylor/slate)
+* [summernote](http://summernote.org/#/)
+* [Trumbowyg](http://alex-d.github.io/Trumbowyg/)
+* [froala](https://www.froala.com/wysiwyg-editor)
+ 
+### Full Feature
+
+* [CodeMirror](http://codemirror.net/index.html)
+* [SmartEditor Basic](http://dev.naver.com/projects/smarteditor) @ Naver
+* [DaumEditor](https://github.com/kakao/DaumEditor) @ Daum
+
+### Markdown
+
+* [Hallo](http://hallojs.org/demo/markdown/)
+* [simplemde-markdown-editor](https://github.com/NextStepWebs/simplemde-markdown-editor)
+
+
+Deploy
+------
+
+### minify
+
+* [babili (babel-minify)](https://github.com/babel/babili)
+* [google Closure Compiler](https://developers.google.com/closure/compiler/), [github-repo](https://github.com/google/closure-compiler-js)
 
 Etc
 ----
@@ -70,7 +101,7 @@ Etc
 
 * [spray.js](https://github.com/adobe/Spry)
 
-### markup language cntrol
+### markup language control
 
 * [Showdown.js](http://softwaremaniacs.org/playground/showdown-highlight/)
 * [Pagedown.js](https://code.google.com/p/pagedown/)
@@ -78,23 +109,16 @@ Etc
 * [flatdoc.js](http://ricostacruz.com/flatdoc/)
 * [strapdown.js](http://strapdownjs.com/)
 
-### text editor
+### CSV parser
 
-[Javascript WYSIWYG editors](https://github.com/cheeaun/mooeditable/wiki/Javascript-WYSIWYG-editors)
+* [papa parser](http://papaparse.com/?utm_source=javascriptweekly&utm_medium=email)
 
-Light Feature
+### file uploader
 
-* [summernote](http://summernote.org/#/)
-* [Trumbowyg](http://alex-d.github.io/Trumbowyg/)
-* [froala](https://www.froala.com/wysiwyg-editor)
- 
-Full Feature
+* [Uppy](https://github.com/transloadit/uppy)
 
-* [CodeMirror](http://codemirror.net/index.html)
-* [SmartEditor Basic](http://dev.naver.com/projects/smarteditor) @ Naver
-* [DaumEditor](https://github.com/kakao/DaumEditor) @ Daum
 
-Markdown
 
-* [Hallo](http://hallojs.org/demo/markdown/)
-* [simplemde-markdown-editor](https://github.com/NextStepWebs/simplemde-markdown-editor)
+### terminal
+
+* [xterm.js](https://github.com/sourcelair/xterm.js)
